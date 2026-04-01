@@ -731,7 +731,7 @@ body {
     gap: 10px;
   }
   .nav-logo {
-    height: 20px;
+    height: 18px;
   }
   .nav-label {
     font-size: 8px;
@@ -739,7 +739,7 @@ body {
   }
   .nav-cta {
     font-size: 10px;
-    padding: 8px 16px;
+    padding: 8px 14px;
   }
 
   /* Hero */
@@ -770,7 +770,7 @@ body {
 
   /* Stats bar */
   .stats-bar {
-    margin: -60px auto 60px auto;
+    margin: 24px auto 60px auto;
     padding: 0 24px;
   }
   .stats-inner {
