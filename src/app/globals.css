@@ -31,6 +31,22 @@ body {
   overflow-x: hidden;
 }
 
+/* Override Tailwind preflight image resets for layout images */
+.hero-image img,
+.about-image img,
+.nav-logo {
+  max-width: none;
+  height: auto;
+}
+.hero-image img {
+  width: 100% !important;
+  height: 100% !important;
+}
+.about-image img {
+  width: 100% !important;
+  height: 100% !important;
+}
+
 /* ============ GLOBAL TYPOGRAPHY ============ */
 .display-font {
   font-family: 'marlide-display-variable', 'Playfair Display', serif;
@@ -698,4 +714,160 @@ body {
   color: #e57373;
   margin-top: 12px;
   text-align: center;
+}
+
+/* ============ MOBILE RESPONSIVE ============ */
+@media (max-width: 768px) {
+  /* Containers & global spacing */
+  .container {
+    padding: 0 24px;
+  }
+
+  /* Nav */
+  .nav {
+    padding: 14px 20px;
+  }
+  .nav-left {
+    gap: 10px;
+  }
+  .nav-logo {
+    height: 20px;
+  }
+  .nav-label {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+  .nav-cta {
+    font-size: 10px;
+    padding: 8px 16px;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: auto;
+  }
+  .hero-content {
+    flex-direction: column;
+    padding: 100px 24px 60px 24px;
+    gap: 40px;
+  }
+  .hero-headline {
+    font-size: 36px;
+  }
+  .hero-sub {
+    font-size: 15px;
+    max-width: 100%;
+  }
+  .hero-cta {
+    padding: 14px 32px;
+    font-size: 12px;
+  }
+  .hero-image {
+    width: 100%;
+    height: 300px;
+    flex-shrink: unset;
+  }
+
+  /* Stats bar */
+  .stats-bar {
+    margin: -60px auto 60px auto;
+    padding: 0 24px;
+  }
+  .stats-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .stat-item {
+    padding: 20px 16px;
+  }
+  .stat-item:nth-child(2) {
+    border-right: none;
+  }
+  .stat-item:nth-child(1),
+  .stat-item:nth-child(2) {
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .stat-value {
+    font-size: 24px;
+  }
+
+  /* About */
+  .about {
+    padding: 80px 0;
+  }
+  .about-grid {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .about-image {
+    width: 100%;
+    height: 300px;
+    flex-shrink: unset;
+  }
+  .section-title {
+    font-size: 28px;
+  }
+
+  /* Curriculum */
+  .curriculum {
+    padding: 80px 0;
+  }
+  .curriculum-header {
+    margin-bottom: 40px;
+  }
+  .session-grid {
+    grid-template-columns: 1fr;
+  }
+  .s-card {
+    padding: 24px;
+  }
+  .s-card-title {
+    font-size: 20px;
+  }
+
+  /* Pillars */
+  .pillars {
+    padding: 80px 0;
+  }
+  .pillars-header {
+    margin-bottom: 40px;
+  }
+  .pillar-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  /* Parallax quote */
+  .parallax-quote {
+    padding: 60px 0;
+  }
+  .parallax-content {
+    padding: 0 24px;
+  }
+  .parallax-content blockquote {
+    font-size: 22px;
+  }
+
+  /* Signup */
+  .signup {
+    padding: 80px 0;
+  }
+  .signup-grid {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .signup-form-wrap {
+    width: 100%;
+    flex-shrink: unset;
+  }
+  .form-card {
+    padding: 28px;
+  }
+
+  /* Footer */
+  .footer-inner {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
 }

@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState, FormEvent } from "react";
-import Image from "next/image";
 
 export default function Home() {
   const [formData, setFormData] = useState({
@@ -57,12 +56,11 @@ export default function Home() {
       {/* NAV */}
       <nav className="nav">
         <div className="nav-left">
-          <Image
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
             className="nav-logo"
             src="/images/cw-logo.png"
             alt="Coastal Wealth"
-            width={130}
-            height={26}
           />
           <div className="nav-divider" />
           <span className="nav-label">Foundations Program</span>
@@ -93,13 +91,8 @@ export default function Home() {
             </a>
           </div>
           <div className="hero-image">
-            <Image
-              src="/images/hero-portrait.jpg"
-              alt="Advisor"
-              width={440}
-              height={540}
-              priority
-            />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/hero-portrait.jpg" alt="Advisor" />
           </div>
         </div>
       </section>
@@ -150,12 +143,8 @@ export default function Home() {
               </div>
             </div>
             <div className="about-image fade-in fade-delay-2">
-              <Image
-                src="/images/about.jpg"
-                alt="Training"
-                width={420}
-                height={480}
-              />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/images/about.jpg" alt="Training" />
             </div>
           </div>
         </div>
