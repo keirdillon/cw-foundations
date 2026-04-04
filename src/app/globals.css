@@ -244,7 +244,7 @@ body {
   position: relative;
   z-index: 2;
   max-width: 1200px;
-  margin: -120px auto 120px auto;
+  margin: -60px auto 120px auto;
   padding: 0 60px;
 }
 .stats-inner {
@@ -714,6 +714,13 @@ body {
   color: #e57373;
   margin-top: 12px;
   text-align: center;
+}
+
+/* ============ DESKTOP STATS BAR OVERRIDE ============ */
+@media (min-width: 769px) {
+  .stats-bar {
+    margin: -60px auto 120px auto;
+  }
 }
 
 /* ============ MOBILE RESPONSIVE ============ */
