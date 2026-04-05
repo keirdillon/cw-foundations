@@ -5,11 +5,7 @@ export const metadata: Metadata = {
   title: "Coastal Wealth — Foundations Program",
   description: "A clear, repeatable system designed to sharpen your financial planning process, increase case size, and build the confidence to deliver more value to every client.",
   icons: {
-    icon: [
-      { url: "/favicon.ico", sizes: "any" },
-      { url: "/icon.png", type: "image/png", sizes: "256x256" },
-    ],
-    apple: "/apple-touch-icon.png",
+    icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%2326304a'/></svg>",
   },
 };
 
